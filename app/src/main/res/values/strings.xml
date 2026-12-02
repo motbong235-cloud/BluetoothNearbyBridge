@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth Nearby Bridge</string>
+    <string name="scan">Scan</string>
+    <string name="scanning">Scanning…</string>
+    <string name="stop_scan">Stop</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="open_bt_settings">Bluetooth Settings</string>
+    <string name="paired">Paired</string>
+    <string name="nearby">Nearby</string>
+    <string name="api_running">API: http://127.0.0.1:8765</string>
+    <string name="api_stopped">API stopped</string>
+    <string name="permission_needed">Bluetooth permission required</string>
+    <string name="grant_permission">Grant</string>
+    <string name="no_devices">No devices yet — tap Scan</string>
+    <string name="rssi_fmt">%1$d dBm</string>
+    <string name="approx_near">Approx. near</string>
+    <string name="approx_medium">Approx. medium</string>
+    <string name="approx_far">Approx. far</string>
+    <string name="approx_unknown">Unknown distance</string>
+    <string name="type_classic">Classic</string>
+    <string name="type_ble">BLE</string>
+    <string name="type_dual">Dual</string>
+    <string name="type_unknown">Unknown</string>
+    <string name="connected">Connected</string>
+    <string name="not_connected">Not connected</string>
+    <string name="lang_toggle">ខ្មែរ</string>
+    <string name="service_channel">Nearby Bridge</string>
+    <string name="service_title">Bluetooth Bridge running</string>
+    <string name="service_text">Local API on 127.0.0.1:8765</string>
+    <string name="only_own_devices">Disconnect only for devices paired with this phone</string>
+    <string name="bt_off">Turn on Bluetooth</string>
+</resources>

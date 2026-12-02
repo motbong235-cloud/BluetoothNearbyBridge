@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BluetoothNearbyBridge" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#1D6ADF</item>
+        <item name="colorPrimaryContainer">#0D3A7A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FF4D6A</item>
+        <item name="colorSurface">#0B1220</item>
+        <item name="colorOnSurface">#E8F0FF</item>
+        <item name="android:statusBarColor">#070E18</item>
+        <item name="android:navigationBarColor">#070E18</item>
+        <item name="android:windowBackground">#070E18</item>
+    </style>
+</resources>

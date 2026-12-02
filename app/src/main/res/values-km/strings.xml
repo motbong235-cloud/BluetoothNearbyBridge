@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bluetooth Nearby Bridge</string>
+    <string name="scan">ស្កេន</string>
+    <string name="scanning">កំពុងស្កេន…</string>
+    <string name="stop_scan">ឈប់</string>
+    <string name="disconnect">ផ្តាច់</string>
+    <string name="open_bt_settings">ការកំណត់ Bluetooth</string>
+    <string name="paired">បានផ្គូផ្គង</string>
+    <string name="nearby">នៅក្បែរ</string>
+    <string name="api_running">API: http://127.0.0.1:8765</string>
+    <string name="api_stopped">API ឈប់</string>
+    <string name="permission_needed">ត្រូវការសិទ្ធិ Bluetooth</string>
+    <string name="grant_permission">អនុញ្ញាត</string>
+    <string name="no_devices">មិនទាន់មានឧបករណ៍ — ចុច ស្កេន</string>
+    <string name="rssi_fmt">%1$d dBm</string>
+    <string name="approx_near">ប្រហែលជិត</string>
+    <string name="approx_medium">ប្រហែលមធ្យម</string>
+    <string name="approx_far">ប្រហែលឆ្ងាយ</string>
+    <string name="approx_unknown">មិនដឹងចម្ងាយ</string>
+    <string name="type_classic">Classic</string>
+    <string name="type_ble">BLE</string>
+    <string name="type_dual">Dual</string>
+    <string name="type_unknown">មិនស្គាល់</string>
+    <string name="connected">បានភ្ជាប់</string>
+    <string name="not_connected">មិនបានភ្ជាប់</string>
+    <string name="lang_toggle">EN</string>
+    <string name="service_channel">Nearby Bridge</string>
+    <string name="service_title">Bluetooth Bridge កំពុងដំណើរការ</string>
+    <string name="service_text">Local API លើ 127.0.0.1:8765</string>
+    <string name="only_own_devices">ផ្តាច់បានតែឧបករណ៍ដែលផ្គូផ្គងនឹងទូរស័ព្ទនេះ</string>
+    <string name="bt_off">បើក Bluetooth</string>
+</resources>
